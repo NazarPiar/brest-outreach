@@ -1,0 +1,6 @@
+.env
+sent.log
+PAUSE
+state.json
+research/
+*.bak
